@@ -36,5 +36,10 @@ This guide assumes that you have the following set up:
 12. You should see something like the following.
 ![image](https://user-images.githubusercontent.com/1392597/160260708-b4541477-1581-4e28-92fc-d519980c9590.png)
 
-13. Test some notifications. If needed, make any adjustments for breaking changes.
-14. If you need to restore from backup, follow steps 6 through 13, except instead of uploading the newer JSON file, choose the backup file you downloaded and import that - and replace everything. This should restore your previous node red setup, including the previous version of the subflow.
+13. Double click the subflow in your palette to open it.
+14. You will see a warning symbol on your node-red-contrib-home-assistant-websocket nodes in the subflow. Example:
+![image](https://user-images.githubusercontent.com/1392597/160261933-0dc07142-5a74-45c0-b0df-50600440e0fe.png)
+
+15. Double click each of the blue node-red-contrib-home-assistant-websocket nodes with the red triangle. When you open up the properties of these nodes, it *should* default to your node-red-contrib-home-assistant-websocket default server connection. If it does NOT do this, then click on the "server" drop down, and select the correct server config. If you see more than one server config, then this may be due to a previous import of the JSON flow that wasn't properly scrubbed. 
+16. Test some notifications. If needed, make any adjustments for breaking changes.
+17. If you need to restore from backup, follow steps 6 through 13, except instead of uploading the newer JSON file, choose the backup file you downloaded and import that - and replace everything. This should restore your previous node red setup, including the previous version of the subflow.
