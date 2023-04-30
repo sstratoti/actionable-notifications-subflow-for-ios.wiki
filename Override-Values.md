@@ -17,6 +17,8 @@ msg.notificationOverride.services = "my_phone, partners_phone, kids_phone"; //co
 msg.notificationOverride.cameraEntity = "camera.my_back_yard";
 msg.notificationOverride.interruptionLevel = "time-sensitive";
 msg.notificationOverride.tag = "xyzTag" // could be that you want to send the same message, but have it appear multiple times on the device rather than overwritten.
+msg.notificationOverride.action1title = "New action Title for action 1!";
+
 return msg;
 ```
 Feed this IN to an iOS Actionable Notification node, and it will override whatever corresponding values you have hard-coded in that iOS Actionable Notification node.
@@ -43,3 +45,7 @@ Which is then passed along to the iOS Actionable Notification node, which in thi
 
 The message comes from the function node. I'm also using a "Who to send messages to?" subflow to set the msg.notificationOverride.services values dynamically depending on who is home, who I want to notify and at what time of day, etc.
 
+For the action1Title override functionality, this override will ONLY occur if that action is fully defined in the config. i.e., it must have a default title in the node's config for it to even consider overriding the title with the value from
+```
+msg.notificationOverride.action1title = "New action Title for action 1!";
+```
