@@ -6,7 +6,7 @@ Overriding values also help reduce the number of notification nodes you have to 
 
 When using the iOS Actionable Notification node, you can dynamically override various properties by setting the `msg.notificationOverride` object. Below is a complete sample that demonstrates how to override each possible value, including the newly added properties.
 
-#### **Sample Code for Overrides**
+### **Sample Code for Overrides**
 
 ```javascript
 // Set msg overrides
